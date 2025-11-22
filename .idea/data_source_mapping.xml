@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/f1e71d7d-1f12-492a-b4b9-6dba3f21f39b/console.sql" value="f1e71d7d-1f12-492a-b4b9-6dba3f21f39b" />
+    <file url="file://$PROJECT_DIR$/app.py" value="f1e71d7d-1f12-492a-b4b9-6dba3f21f39b" />
+  </component>
+</project>
